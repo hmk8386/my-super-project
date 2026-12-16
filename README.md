@@ -17,4 +17,7 @@ Day 2: I haven't received either of the two.!
 I’ve received the Pull Shark badge, but it seems I went about it the wrong way for Pair Extraordinaire.
 
 ### December 06, 2026
-Hmm... I’m looking for a way to get the "Pair Extraordinaire."
+Hmm... I’m looking for a way to get the "Pair Extraordinaire".
+
+### December 13, 2026
+Yep, Pair Extraordinaire!
